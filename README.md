@@ -1,6 +1,6 @@
 # Allen Jiji
 
-I’m a software engineer who loves building AI agents, useful products, reliable API integrations, and developer tools with Ruby on Rails, TypeScript, and Python.
+I’ve taken products from the first customer conversation to production — AI agents, developer tools, and API integrations, mostly in Ruby on Rails, TypeScript, and Python.
 
 ## Projects
 
