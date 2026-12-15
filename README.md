@@ -1,7 +1,5 @@
 Things I’ve built — some at work, some because I wanted them to exist. More at [allenjiji.com](https://allenjiji.com).
 
-## Projects
-
 | Project | Description | Demo / download | Code |
 | --- | --- | --- | --- |
 | **DWH** | Strata’s open-source Ruby gem for connecting to, querying, and inspecting data warehouses through one API. I added the BigQuery and ClickHouse adapters. | [RubyGems](https://rubygems.org/gems/dwh) | [Code](https://github.com/stratasite/dwh) |
