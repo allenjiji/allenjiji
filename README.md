@@ -1,36 +1,57 @@
-Website: [allenjiji.com](https://allenjiji.com/)
+<div align="center">
 
-#### Connect:
-[![LinkedIn](https://img.shields.io/badge/-LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/allenjiji/)
+# Allen Jiji
 
-#### Contact:
-[![Gmail](https://img.shields.io/badge/-GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:allenjiji2604@gmail.com)
+### Software engineer building reliable products, AI systems, and developer tools.
 
-<!--
-![deuterium's github](https://github-readme-stats.vercel.app/api?username=allenjiji&show_icons=true&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=allenjiji&layout=compact) -->
+[Website](https://allenjiji.com) · [LinkedIn](https://www.linkedin.com/in/allenjiji/) · [Email](mailto:allenjiji2604@gmail.com)
 
+</div>
 
-#### Write in:
+I’m a Senior Software Engineer (Founding) at a startup building business intelligence tools. I work across product engineering and systems design: turning ambiguous problems into shipped features, designing APIs and data flows, and building AI-assisted workflows that are bounded, testable, and useful in production.
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white)
+My strongest foundation is Ruby on Rails and full-stack product development with React/TypeScript. I’m currently focused on applied AI, agent infrastructure, retrieval, evaluation, guardrails, integrations, and the engineering systems that help small teams ship with a high quality bar.
 
-#### Work with:
+## What I build professionally
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray)
-![Rails](https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white)
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+- Product systems from architecture and planning through release and iteration
+- AI workflows with tool execution, validation, persistence, human handoffs, and evaluation
+- APIs, integrations, OAuth/webhooks, background jobs, and data-heavy backend services
+- Rails and React/TypeScript applications that are maintainable by the teams that own them
+
+Professional work is described at a high level here to keep employer-specific implementation details private. The projects below are the public proof-of-work.
+
+## Products
+
+| Project | What it does | Visit |
+| --- | --- | --- |
+| [NotSoFAQs](https://github.com/allenjiji/notsofaqs) | Document-grounded Q&A that cites the passages it used and refuses when the source material does not support an answer. | [Source](https://github.com/allenjiji/notsofaqs) |
+| [ParamsPage](https://allenjiji.github.io/params.page/) | A small browser-based utility for turning URL parameters into a readable confirmation page, with an interactive builder. | [Live tool](https://allenjiji.github.io/params.page/) · [Source](https://github.com/allenjiji/params.page) |
+| [Quick Resume Ranker](https://quick-resume-ranker.onrender.com) | A decision-support tool for comparing PDF resumes against weighted role requirements. Results are intended to support human review. | [Live tool](https://quick-resume-ranker.onrender.com) · [Source](https://github.com/allenjiji/resume-ranker) |
+
+## Experiments and tinkering
+
+| Project | What I’m exploring |
+| --- | --- |
+| [LocalChat](https://allenjiji.github.io/localchat) | Browser-native conversations with an on-device language model and no server round-trip. |
+| [Blink](https://github.com/allenjiji/blink) | A quiet menu-bar reminder built around the 20-20-20 eye-care rule. |
+
+## Tools I reach for
+
+**Languages:** Ruby · Python · TypeScript · JavaScript · SQL
+
+**Product engineering:** Ruby on Rails · React · REST/GraphQL APIs · PostgreSQL · Redis · background jobs · TDD
+
+**AI and systems:** LLM tool workflows · retrieval/RAG · evals · guardrails · MCP · integrations · event-driven systems
+
+**Delivery:** Git · GitHub Actions · CI/CD · Docker · AWS · observability · release engineering
+
+## A little more
+
+I enjoy small, high-ownership teams where engineering includes understanding the user, making the trade-offs, and following the work through to a reliable release. Outside work, I keep building small products to learn by shipping.
+
+<div align="center">
+
+[allenjiji.com](https://allenjiji.com) · [LinkedIn](https://www.linkedin.com/in/allenjiji/) · [allenjiji2604@gmail.com](mailto:allenjiji2604@gmail.com)
+
+</div>
