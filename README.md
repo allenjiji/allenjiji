@@ -1,6 +1,6 @@
 # Allen Jiji
 
-I’ve taken products from the first customer conversation to production — full-stack apps, AI agents, data tooling, and API integrations, mostly in Ruby on Rails, TypeScript, and Python.
+Things I’ve built — some at work, some because I wanted them to exist. More at [allenjiji.com](https://allenjiji.com).
 
 ## Projects
 
