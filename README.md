@@ -1,5 +1,3 @@
-# Allen Jiji
-
 Things I’ve built — some at work, some because I wanted them to exist. More at [allenjiji.com](https://allenjiji.com).
 
 ## Projects
